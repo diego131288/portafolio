@@ -6,7 +6,7 @@ Soy Senior AI Engineer y desarrollador Full Stack. Mi trabajo no es tanto escrib
 
 ### 1. [Sistema de gestión de personal en producción](piezas/01-sistema-gestion-personal.md)
 
-Una aplicación web de uso diario donde viven el personal, las incidencias, las vacaciones, el comedor, el presupuesto y la supervisión de asistencias, con autenticación, roles y permisos, flujos de aprobación y reportes. React y TypeScript en el frente, Node.js y PostgreSQL detrás, desplegada en Railway. No es una demo: está en producción, con usuarios reales, y cada módulo se verifica en computadora, tableta y teléfono antes de darse por terminado. El código no se publica: el sistema se muestra funcionando en una demo con datos sintéticos (en preparación), y quien quiera revisar el código puede solicitarme acceso privado.
+Una aplicación web de uso diario donde viven el personal, las incidencias, las vacaciones, el comedor, el presupuesto y la supervisión de asistencias, con autenticación, roles y permisos, flujos de aprobación y reportes. React y TypeScript en el frente, Node.js y PostgreSQL detrás, desplegada en Railway. No es una demo: está en producción, con usuarios reales, y cada módulo se verifica en computadora, tableta y teléfono antes de darse por terminado. El código no se publica: el sistema se muestra funcionando en una demo con datos sintéticos (en preparación; el enlace quedará publicado aquí mismo, y las credenciales de acceso se entregan únicamente junto con mi CV), y quien quiera revisar el código puede solicitarme acceso privado.
 
 ### 2. [APRENDE — plataforma de estudio para admisión a media superior](piezas/02-aprende.md)
 

@@ -2,7 +2,7 @@
 
 **React · TypeScript · Node.js / Express · PostgreSQL · Railway · GitHub Actions**
 
-> Demo con datos sintéticos: en preparación; el enlace y las credenciales de la cuenta de demostración se entregan junto con mi CV.
+> Demo con datos sintéticos: en preparación; en cuanto esté lista, el enlace para entrar a verla quedará publicado aquí mismo. Las credenciales de la cuenta de demostración se entregan únicamente junto con mi CV.
 > El código no se publica: si quieres revisarlo, solicítame acceso y te lo comparto de forma privada.
 
 ## De dónde nació
@@ -25,4 +25,4 @@ Defino el producto y las reglas, diseño los datos y los criterios de aceptació
 
 ## Sobre el código
 
-El código de este sistema no se publica. Es el sistema real, en operación todos los días, y publicar su código sería entregar el mapa completo de algo que está trabajando. Lo que sí se puede ver es el sistema funcionando: la demo corre con datos sintéticos y una cuenta de demostración, y su acceso se entrega junto con mi CV. Y si un reclutador o un evaluador técnico quiere revisar el código, puede solicitármelo y le doy acceso privado al repositorio.
+El código de este sistema no se publica. Es el sistema real, en operación todos los días, y publicar su código sería entregar el mapa completo de algo que está trabajando. Lo que sí se puede ver es el sistema funcionando: la demo corre con datos sintéticos y una cuenta de demostración, y el enlace para entrar a verla quedará publicado en este mismo portafolio en cuanto esté lista; las credenciales de acceso se entregan únicamente junto con mi CV. Y si un reclutador o un evaluador técnico quiere revisar el código, puede solicitármelo y le doy acceso privado al repositorio.
