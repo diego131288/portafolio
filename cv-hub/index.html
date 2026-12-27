@@ -211,7 +211,12 @@ navigator.clipboard.writeText(b.dataset.copy).then(function(){fin('Copiado');},f
       ['alt','aria-label'].forEach(function(a){
         var v = el.getAttribute(a); if(!v) return;
         var map = toEn ? EN : ES; var t = norm(v);
-        if (map[t]) el.setAttribute(a, map[t]);
+        if (map[t]) { el.setAttribute(a, map[t]); return; }
+        var parts = t.split(': ');
+        if (parts.length > 1) {
+          var done = parts.map(function(x){ return map[x] || x; });
+          if (done.join(': ') !== t) el.setAttribute(a, done.join(': '));
+        }
       });
     });
   }
