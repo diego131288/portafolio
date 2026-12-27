@@ -24,6 +24,18 @@ El método con el que construyo: agentes con roles separados (diseño, datos y b
 
 Caso de estudio, en curso, de la migración del sistema en producción a Java 21 con Spring Boot, Angular 21 y Oracle, con fronteras entre módulos pensadas para partirlo en microservicios en OpenShift.
 
+### 5. [Señalización digital para pantallas](piezas/05-senalizacion-digital.md)
+
+Sistema de panel web y aplicación Android que alimenta las pantallas informativas de un edificio desde un solo lugar: cada pantalla se registra sola, recibe su programación de imágenes y video y la reproduce en ciclo, con avisos prioritarios con vigencia, papelera con recuperación y validación de los videos antes de publicarlos.
+
+### 6. [Asistente de IA sobre datos propios](piezas/06-asistente-ia-datos.md)
+
+Asistente que responde en lenguaje natural sobre los datos y documentos de la operación: localiza la fuente, contesta con fundamento en ella y deja la evidencia consultable; cada respuesta se coteja contra el original antes de darse por buena. LLM, MCP y conectores.
+
+### 7. [Página con probador virtual para un diseñador de moda](piezas/07-probador-virtual-moda.md)
+
+Página para el atelier de un diseñador de alta costura donde la clienta se prueba los vestidos sobre su propia foto antes de la confección, con la serie fotográfica editorial producida con IA y verificada pieza por pieza contra el vestido real.
+
 ## Cómo trabajo
 
 1. **Especificar:** alcance, criterios de aceptación y casos límite antes de construir (Spec-Driven Development).
