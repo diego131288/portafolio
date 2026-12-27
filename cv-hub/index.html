@@ -184,4 +184,68 @@ lb.addEventListener('touchend', function(e){ if (tx === null) return; var dx = e
 document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){
 var fin=function(t){b.textContent=t;setTimeout(function(){b.textContent='Copiar';},1800);};
 if(!navigator.clipboard){fin('Selecciónalo');return;}
-navigator.clipboard.writeText(b.dataset.copy).then(function(){fin('Copiado');},function(){fin('Selecciónalo');});});});</script></body></html>
+navigator.clipboard.writeText(b.dataset.copy).then(function(){fin('Copiado');},function(){fin('Selecciónalo');});});});</script>
+<script>
+(function(){
+  var EN = {"Convierto procesos reales en sistemas web en producción. Defino las reglas, dirijo agentes de IA que los construyen y no doy nada por terminado hasta verlo funcionar en pantalla con datos reales.": "I turn real processes into production web systems. I define the rules, direct the AI agents that build them, and I don't call anything finished until I see it working on screen with real data.", "Tlalnepantla, Estado de México. Trabajo remoto. Experiencia desde agosto de 2024.": "Tlalnepantla, State of Mexico. Remote work. Experience since August 2024.", "Ver las demos": "View the demos", "Descargar mi CV (PDF)": "Download my resume (PDF)", "Correo": "Email", "Proyectos": "Projects", "Cómo trabajo": "How I work", "Galería": "Gallery", "Construidos dirigiendo agentes de IA y verificados en pantalla. Cuatro se pueden probar ahora mismo, con datos ficticios.": "Built by directing AI agents and verified on screen. Four of them can be tried right now, with fictional data.", "Sistema integral de administración de personal": "Comprehensive personnel administration system", "▶ Demo en vivo": "▶ Live demo", "Ampliar captura": "Enlarge screenshot", "En producción": "In production", "Reúne en una sola base de datos la administración del personal de un hospital: plantilla, incidencias, vacaciones con su regla normativa de cálculo, tiempo por tiempo, Personal 08, presupuesto en sus formatos oficiales de Excel, comedor con la plantilla delegacional completa, ausentismo, indicadores y reportes en PDF para las jefaturas. Se construyó contra 58 documentos normativos, con permisos por módulo y estados que siempre llevan texto e ícono.": "It brings a hospital's personnel administration together in a single database: roster, incidents, vacations with their regulatory calculation rules, time-for-time exchanges, Personal 08, budget in its official Excel formats, dining hall with the complete delegation-wide roster, absenteeism, indicators, and PDF reports for department heads. It was built against 58 regulatory documents, with per-module permissions and statuses that always pair text with an icon.", "Usuario": "User", "Contraseña": "Password", "Copiar": "Copy", "Copiado": "Copied", "Selecciónalo": "Select it", "▶ Entrar a la demo en vivo": "▶ Open the live demo", "APRENDE: estudio para la admisión a media superior": "APRENDE: study for admission to upper secondary school", "Un banco de 1,644 preguntas en 10 materias y 95 temas. El alumno entra con su CURP, un diagnóstico lo ubica en cada materia y después practica tema por tema, con la explicación de cada reactivo. Su calificación se mueve con el mini-examen de cada tema y el avance queda registrado.": "A bank of 1,644 questions across 10 subjects and 95 topics. Students sign in with their CURP, a diagnostic places them in each subject, and then they practice topic by topic, with an explanation for every question. Their grade moves with each topic's mini-exam, and progress is recorded.", "Señalización digital para pantallas": "Digital signage for screens", "Panel web": "Web panel", "Aplicación Android de quiosco": "Android kiosk app", "Contenido programado": "Scheduled content", "Un solo panel alimenta las pantallas informativas de un edificio. Cada pantalla se registra sola y reproduce en ciclo las imágenes y videos que tiene programados. Hay avisos prioritarios con vigencia, papelera con recuperación, validación de videos antes de publicarlos, arranque automático y reproductor Android descargable.": "A single panel feeds the information screens of a building. Each screen registers itself and loops the images and videos scheduled for it. It has priority notices with effective dates, a recycle bin with recovery, video validation before publishing, automatic startup, and a downloadable Android player.", "Probador virtual para un diseñador de moda": "Virtual try-on for a fashion designer", "Página web": "Website", "Probador virtual con IA": "AI virtual try-on", "Producción editorial de imágenes": "Editorial image production", "Para el atelier de Albertho Hernández, diseñador de alta costura: la clienta se prueba los vestidos sobre su propia foto antes de la confección. La serie editorial se produjo con IA, se verificó pieza por pieza contra el vestido real y se muestra con autorización del diseñador.": "For the atelier of Albertho Hernández, haute couture designer: clients try the dresses on over their own photo before the garment is made. The editorial series was produced with AI, verified piece by piece against the real dress, and is shown with the designer's authorization.", "Página pública: se entra sin usuario ni contraseña.": "Public page: no user or password needed.", "▶ Ver la página en vivo": "▶ View the live page", "Sin demo pública: se explican por escrito": "No public demo: described in writing", "Migración a stack empresarial": "Migration to an enterprise stack", "≡ Descripción escrita": "≡ Written description", "En curso": "In progress", "APIs REST, modelo de datos en Oracle, permisos por perfil y pruebas de integración. Los datos se mapean campo por campo con validación de schemas; duplicados, fechas inválidas y claves sin correspondencia quedan en cuarentena. La arquitectura modular está lista para partirse en microservicios sobre OpenShift.": "REST APIs, data model in Oracle, per-profile permissions, and integration tests. Data is mapped field by field with schema validation; duplicates, invalid dates, and unmatched keys are quarantined. The modular architecture is ready to be split into microservices on OpenShift.", "Asistente de IA sobre datos propios": "AI assistant over your own data", "MCP y conectores": "MCP and connectors", "Responde en lenguaje natural sobre los datos y documentos de la operación: localiza la fuente, contesta con fundamento en ella y deja la evidencia a la mano. Cada respuesta se coteja contra el original antes de darse por buena.": "It answers in natural language over the operation's data and documents: it locates the source, answers grounded in it, and keeps the evidence at hand. Every answer is checked against the original before it counts as good.", "Orquestación de agentes y automatización": "Agent orchestration and automation", "Orquestación multiagente": "Multi-agent orchestration", "Varios agentes de IA construyen, auditan y entregan en paralelo. Cada encargo lleva criterios de aceptación, lo revisa un agente distinto del que lo construyó y nada se acepta sin verlo en pantalla. Incluye pipelines de documentos y datos con trazabilidad y bitácora.": "Several AI agents build, audit, and deliver in parallel. Every assignment carries acceptance criteria, is reviewed by a different agent than the one that built it, and nothing is accepted without seeing it on screen. It includes document and data pipelines with traceability and logs.", "El mismo recorrido para cada módulo.": "The same walkthrough for every module.", "El proceso antes que el código": "Process before code", "Con los usuarios defino las reglas: quién registra, quién aprueba, qué pasa con un duplicado y cuál es la fuente real.": "With the users I define the rules: who records, who approves, what happens with a duplicate, and which is the real source.", "Especificación": "Specification", "Alcance, criterios de aceptación y los casos que pueden romper el módulo.": "Scope, acceptance criteria, and the cases that could break the module.", "Construcción y revisión": "Build and review", "Los agentes construyen y revisa uno distinto del que escribió.": "The agents build, and a different one than the writer reviews.", "Cierre": "Sign-off", "Datos reales en computadora, tableta y teléfono. Si falta algo, es una etapa, todavía no está listo.": "Real data on computer, tablet, and phone. If something is missing, it's a stage, not finished yet.", "Video del sistema": "System video", "Recorrido narrado de 2:32 por el sistema de gestión de personal: cómo se capturan las incidencias y el tiempo por tiempo, con sus candados y avisos. Todo con datos de demostración.": "A narrated 2:32 tour of the personnel management system: how incidents and time-for-time exchanges are recorded, with their locks and notices. All with demo data.", "Galería de las demos": "Demo gallery", "Capturas reales. Toca una para verla grande y avanza con las flechas o deslizando.": "Real screenshots. Tap one to see it large and move with the arrows or by swiping.", "Sistema del hospital — Tiempo por Tiempo": "Hospital system — Time-for-Time", "Sistema del hospital — Plantilla del personal": "Hospital system — Personnel roster", "Señalización — tablero del panel": "Signage — panel dashboard", "Señalización — programación de contenidos": "Signage — content scheduling", "APRENDE — diagnóstico del alumno": "APRENDE — student diagnostic", "Albertho Hernández — portada": "Albertho Hernández — cover", "Albertho Hernández — probador del vestido Skarlette": "Albertho Hernández — trying on the Skarlette dress", "Sistema del hospital: Tiempo por Tiempo": "Hospital system: Time-for-Time", "APRENDE: diagnóstico del alumno": "APRENDE: student diagnostic", "Señalización: tablero del panel": "Signage: panel dashboard", "Albertho Hernández: probador del vestido Skarlette": "Albertho Hernández: trying on the Skarlette dress", "✕ Cerrar": "✕ Close", "Escríbeme por WhatsApp": "Message me on WhatsApp", "Secciones": "Sections"};
+  var ES = {}; Object.keys(EN).forEach(function(k){ ES[EN[k]] = k; });
+  var lang = 'es';
+  try { lang = localStorage.getItem('hub-lang') || 'es'; } catch(e){}
+  function norm(s){ return s.replace(/\u00a0/g,' ').replace(/\s+/g,' ').trim(); }
+  function swapText(node, toEn){
+    var t = norm(node.nodeValue); if(!t) return;
+    var map = toEn ? EN : ES;
+    if (map[t]) { node.nodeValue = map[t]; return; }
+    if (toEn) { var m = t.match(/^(\d+) de (\d+)$/); if (m) node.nodeValue = m[1] + ' of ' + m[2]; }
+    else { var m2 = t.match(/^(\d+) of (\d+)$/); if (m2) node.nodeValue = m2[1] + ' de ' + m2[2]; }
+  }
+  function walk(root, toEn){
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: function(n){
+      if (!n.parentElement) return NodeFilter.FILTER_REJECT;
+      var tag = n.parentElement.tagName;
+      if (tag === 'SCRIPT' || tag === 'STYLE') return NodeFilter.FILTER_REJECT;
+      return NodeFilter.FILTER_ACCEPT; }});
+    var nodes = [], n; while (n = w.nextNode()) nodes.push(n);
+    nodes.forEach(function(x){ swapText(x, toEn); });
+    root.querySelectorAll('[alt],[aria-label]').forEach(function(el){
+      ['alt','aria-label'].forEach(function(a){
+        var v = el.getAttribute(a); if(!v) return;
+        var map = toEn ? EN : ES; var t = norm(v);
+        if (map[t]) el.setAttribute(a, map[t]);
+      });
+    });
+  }
+  function apply(l){
+    lang = l;
+    walk(document.body, l === 'en');
+    document.documentElement.lang = l;
+    var b = document.getElementById('langBtn');
+    if (b) b.innerHTML = (l === 'en' ? '<u><b>EN</b></u> | ES' : 'EN | <u><b>ES</b></u>');
+    try { localStorage.setItem('hub-lang', l); } catch(e){}
+  }
+  var busy = false;
+  var obs = new MutationObserver(function(muts){
+    if (lang !== 'en' || busy) return;
+    busy = true;
+    muts.forEach(function(m){ m.addedNodes.forEach(function(n){
+      if (n.nodeType === 3) swapText(n, true);
+      else if (n.nodeType === 1) walk(n, true);
+    }); });
+    busy = false;
+  });
+  document.addEventListener('DOMContentLoaded', function(){
+    var nav = document.querySelector('nav');
+    if (nav) {
+      var b = document.createElement('button');
+      b.id = 'langBtn'; b.type = 'button';
+      b.setAttribute('aria-label', 'Cambiar idioma / Switch language');
+      b.style.cssText = 'margin-left:auto;background:#fff;border:1px solid #c9d4e2;border-radius:999px;padding:4px 12px;font:inherit;font-size:.85em;cursor:pointer;box-shadow:0 1px 2px rgba(20,40,70,.18);color:#1f3a5f;';
+      b.addEventListener('click', function(){ apply(lang === 'en' ? 'es' : 'en'); });
+      nav.appendChild(b);
+    }
+    if (lang === 'en') apply('en'); else apply('es');
+    obs.observe(document.body, { childList: true, subtree: true });
+  });
+})();
+</script>
+</body></html>
