@@ -7,7 +7,7 @@
 
 ## La idea
 
-APRENDE es una plataforma que construí para los chavos que se preparan para el examen de admisión a media superior. La idea era sencilla: estudiar con material suelto deja huecos, porque sin una estructura por temas no hay manera de saber qué ya dominas y qué te falta.
+APRENDE es una plataforma que construí para estudiantes que se preparan para el examen de admisión a media superior. La idea era sencilla: estudiar con material suelto deja huecos, porque sin una estructura por temas no hay manera de saber qué ya dominas y qué te falta.
 
 ## Cómo funciona
 
